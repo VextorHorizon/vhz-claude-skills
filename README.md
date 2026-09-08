@@ -2,6 +2,7 @@
 
 Personal Claude Code kit — Obsidian second-brain skills, a delegation subagent, and the
 machine config that makes a terminal session bearable to look at.
+later for ChatGPT migration
 
 Installable as a plugin. The `config/` and `docs/` folders are restored by hand.
 
